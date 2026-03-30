@@ -11,11 +11,11 @@ permalink: /hands-on/linux_prerequisites/basic-file-editing.html
 
 > ‼️ To begin, make sure you have a [user account at CSC](https://docs.csc.fi/accounts/how-to-create-new-user-account/) that is a member of a project which [has access to the Puhti service](https://docs.csc.fi/accounts/how-to-add-service-access-for-project/).
 >
-> ☝🏻 You should also have already [logged in to Puhti with SSH](https://csc-training.github.io/csc-env-eff/hands-on/connecting/ssh-puhti.html).
+> ☝🏻 You should also have already [logged in to Puhti with SSH](https://csc-training.github.io/csc-env-eff-old/hands-on/connecting/ssh-puhti.html).
 >
-> ☝🏻 Note: For graphical output to work you need to log in with `ssh -X cscusername@puhti.csc.fi`. On Windows/macOS you also need to have an X server installed and running. [See details in the previous tutorial](https://csc-training.github.io/csc-env-eff/hands-on/connecting/ssh-puhti.html#remote-graphics). Another option is to use the Puhti web interface.
+> ☝🏻 Note: For graphical output to work you need to log in with `ssh -X cscusername@puhti.csc.fi`. On Windows/macOS you also need to have an X server installed and running. [See details in the previous tutorial](https://csc-training.github.io/csc-env-eff-old/hands-on/connecting/ssh-puhti.html#remote-graphics). Another option is to use the Puhti web interface.
 
-In the [previous tutorial](https://csc-training.github.io/csc-env-eff/hands-on/linux_prerequisites/basic-linux-commands.html) we downloaded a file called `my-first-file.txt`, made a copy of it named `YourName-first-file.txt`, and now we practice how to edit it!
+In the [previous tutorial](https://csc-training.github.io/csc-env-eff-old/hands-on/linux_prerequisites/basic-linux-commands.html) we downloaded a file called `my-first-file.txt`, made a copy of it named `YourName-first-file.txt`, and now we practice how to edit it!
 
 💬 These exercises are done with the `nano` editor, but you can use your favorite editor too.
 
@@ -46,8 +46,8 @@ In the [previous tutorial](https://csc-training.github.io/csc-env-eff/hands-on/l
 1. Download an image and a pdf:
 
    ```bash
-   wget https://raw.githubusercontent.com/csc-training/csc-env-eff/master/_slides/img/terminal_icon.png
-   wget https://raw.githubusercontent.com/csc-training/csc-env-eff/master/_slides/img/schrodingerscat.pdf
+   wget https://raw.githubusercontent.com/csc-training/csc-env-eff-old/master/_slides/img/terminal_icon.png
+   wget https://raw.githubusercontent.com/csc-training/csc-env-eff-old/master/_slides/img/schrodingerscat.pdf
    ```
 
 2. Open the image with `eog` or using the file browser of the Puhti web interface.
@@ -90,4 +90,4 @@ In the [previous tutorial](https://csc-training.github.io/csc-env-eff/hands-on/l
 
 💡 You can read more about `scp` and moving files from [Docs CSC: Copying files using scp](https://docs.csc.fi/data/moving/scp/)
 
-💬 One way to display `html` files on Puhti is to go through the Allas object storage service. After configuring Allas there's `a-commands` which enable publishing files on the internet. This is instructed in the [Allas tutorial](https://csc-training.github.io/csc-env-eff/hands-on/allas/tutorial_allas-file-transfer.html).
+💬 One way to display `html` files on Puhti is to go through the Allas object storage service. After configuring Allas there's `a-commands` which enable publishing files on the internet. This is instructed in the [Allas tutorial](https://csc-training.github.io/csc-env-eff-old/hands-on/allas/tutorial_allas-file-transfer.html).

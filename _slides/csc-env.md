@@ -8,7 +8,7 @@ lang: en
 These slides are used _e.g_. in [eLena](https://e-learn.csc.fi/),
 [Docs CSC](https://docs.csc.fi/) and hopefully in Universities'
 own materials introducing high-performance computing. Related
-[tutorials and exercises can be found in GitHub](https://csc-training.github.io/csc-env-eff/).
+[tutorials and exercises can be found in GitHub](https://csc-training.github.io/csc-env-eff-old/).
 Navigate slides with arrow keys.
 
 <br>

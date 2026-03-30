@@ -23,7 +23,7 @@ create pull requests from a fork of the repo.
 
 ## Making changes using pull requests
 
-The csc-env-eff repository uses 'master' as the default branch. You can make
+The csc-env-eff-old repository uses 'master' as the default branch. You can make
 changes using the web GUI, command-line or desktop application.
 
 The master branch is protected. You cannot make changes to it directly.
@@ -91,7 +91,7 @@ request (the two choices at the bottom).
 #### Overview:
 
 - Clone the repository (if not done already):
-  `git clone https://github.com/csc-training/csc-env-eff.git`.
+  `git clone https://github.com/csc-training/csc-env-eff-old.git`.
 - Change to master branch (if not there already): `git checkout master`.
 - Update your local repository: `git pull`.
 - Create a new branch from the master branch: `git checkout -b my-new-branch`.

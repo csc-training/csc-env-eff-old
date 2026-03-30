@@ -66,7 +66,7 @@ permalink: /hands-on/modules/module-exercise-with-aligners.html
 
 Bioconda is a popular Conda channel for bioinformatics software. It provides an easy method to install thousands of software packages related to biomedical research. Conda environments are, however, problematic on supercomputers with parallel file systems since they create too many files. The solution is to use containerized environments.
 
-☝🏻 Installing software and containers will be discussed more in sections [8](https://csc-training.github.io/csc-env-eff/part-2/installing/) and [9](https://csc-training.github.io/csc-env-eff/part-2/containers/). Feel free to return to this tutorial later.
+☝🏻 Installing software and containers will be discussed more in sections [8](https://csc-training.github.io/csc-env-eff-old/part-2/installing/) and [9](https://csc-training.github.io/csc-env-eff-old/part-2/containers/). Feel free to return to this tutorial later.
 
 1. Look for the MetaBAT2 application like we did above with RSeQC:
 

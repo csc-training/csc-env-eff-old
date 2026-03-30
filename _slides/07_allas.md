@@ -89,7 +89,7 @@ Unported License, [http://creativecommons.org/licenses/by-sa/4.0/](http://creati
   allas-conf
   ```
 - [Study the manual and start using Allas with `rclone` or `a-tools`](https://docs.csc.fi/data/Allas/)
-- [This course](https://csc-training.github.io/csc-env-eff/part-1/allas/) includes also hands-on tutorials and a tutorial video about Allas
+- [This course](https://csc-training.github.io/csc-env-eff-old/part-1/allas/) includes also hands-on tutorials and a tutorial video about Allas
 
 # Allas -- `rclone`
 

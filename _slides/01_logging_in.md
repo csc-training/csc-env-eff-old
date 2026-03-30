@@ -37,7 +37,7 @@ Unported License, [http://creativecommons.org/licenses/by-sa/4.0/](http://creati
 - Logging in with SSH requires setting up **SSH keys**
   - A key pair is created and the **public** key is uploaded to MyCSC
   - Using SSH keys is easier and safer than using a password with every login
-  - Read the [documentation](https://docs.csc.fi/computing/connecting/ssh-keys/) and do the [tutorial](https://csc-training.github.io/csc-env-eff/hands-on/connecting/ssh-keys.html)
+  - Read the [documentation](https://docs.csc.fi/computing/connecting/ssh-keys/) and do the [tutorial](https://csc-training.github.io/csc-env-eff-old/hands-on/connecting/ssh-keys.html)
   - Consult the [FAQ](https://docs.csc.fi/support/faq/ssh-keys-not-working/) or contact <servicedesk@csc.fi> to troubleshoot issues
 
 # Login with SSH (2/2)

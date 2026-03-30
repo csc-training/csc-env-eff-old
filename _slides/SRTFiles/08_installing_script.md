@@ -205,7 +205,7 @@ In other words, be sure to benchmark your new software.
 # More information 
 
 - See tutorials for each category for more detailed instructions
-  - [Installation tutorials](https://csc-training.github.io/csc-env-eff/#8-installing-your-own-software)
+  - [Installation tutorials](https://csc-training.github.io/csc-env-eff-old/#8-installing-your-own-software)
 - Check CSC Docs pages:
   - [Compiling applications in Puhti](https://docs.csc.fi/computing/compiling-puhti/)
   - [Compiling applications in Mahti](https://docs.csc.fi/computing/compiling-mahti/)

@@ -1,6 +1,6 @@
 # Previewing the site locally
 
-The <https://csc-training.github.io/csc-env-eff> site is built using *Jekyll* and
+The <https://csc-training.github.io/csc-env-eff-old> site is built using *Jekyll* and
 the *Just the Docs* theme. When developing new material (e.g. tutorials), it is
 useful to build the site locally to preview the changes.
 
@@ -33,13 +33,13 @@ For Ubuntu 22.04, the steps are as follows:
 ## Step 2. Build the site locally
 
 1. Open a Terminal.
-2. Clone the csc-env-eff git repo.
+2. Clone the csc-env-eff-old git repo.
    ```bash
-   git clone https://github.com/csc-training/csc-env-eff.git
+   git clone https://github.com/csc-training/csc-env-eff-old.git
    ```
 3. In the root directory, build the site and serve it on a local server.
    ```bash
-   cd csc-env-eff
+   cd csc-env-eff-old
    bundle exec jekyll serve
    ```
 4. **Note:** When doing this the first time, you will likely get an error about

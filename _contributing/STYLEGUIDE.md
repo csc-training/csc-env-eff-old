@@ -5,7 +5,7 @@
 - For tutorials and exercises, please see this
   [Markdown syntax guide](https://www.markdownguide.org/tools/jekyll/) and this
   [Markdown example tutorial](example_tutorial.md).
-- The csc-env-eff website uses the Just the Docs Jekyll theme,
+- The csc-env-eff-old website uses the Just the Docs Jekyll theme,
   [see documentation here](https://just-the-docs.com/).
 - For slides, see this
   [syntax guide](https://github.com/csc-training/slidefactory-template/blob/master/guide/syntax-guide.md)

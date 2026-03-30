@@ -28,7 +28,7 @@ are working.
 Otherwise, the instructions are as follows:
 
 1. Go the same directory as the source `.md` files. If you haven't yet cloned
-   the repository, do so: `git clone https://github.com/csc-training/csc-env-eff`.
+   the repository, do so: `git clone https://github.com/csc-training/csc-env-eff-old`.
    Note, this must be a subfolder in your `$HOME`.
 2. Run command:
 
@@ -51,7 +51,7 @@ Otherwise, the instructions are as follows:
    ```
 
 5. To create the whole slide deck, add your page to the top of the Makefile
-   at `csc-env-eff/_slides/Makefile` and run `make`.
+   at `csc-env-eff-old/_slides/Makefile` and run `make`.
 
 > Note, don't publish the theme and slidefactory accessory files, just the
 HTML. Note also that `a-publish` will not _overwrite_ files in Allas by

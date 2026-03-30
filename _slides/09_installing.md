@@ -112,7 +112,7 @@ Unported License, [http://creativecommons.org/licenses/by-sa/4.0/](http://creati
 # More information 
 
 - See the tutorials for each category for more detailed instructions
-  - [Installation tutorials](https://csc-training.github.io/csc-env-eff/#8-installing-your-own-software)
+  - [Installation tutorials](https://csc-training.github.io/csc-env-eff-old/#8-installing-your-own-software)
 - Check the Docs CSC pages:
   - [Installation overview](https://docs.csc.fi/computing/installing/)
   - Compiling applications in [Puhti](https://docs.csc.fi/computing/compiling-puhti/) and [Mahti](https://docs.csc.fi/computing/compiling-mahti/)

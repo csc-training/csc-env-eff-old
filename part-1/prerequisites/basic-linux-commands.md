@@ -11,7 +11,7 @@ permalink: /hands-on/linux_prerequisites/basic-linux-commands.html
 
 > ‼️ To begin make sure you have a [user account at CSC](https://docs.csc.fi/accounts/how-to-create-new-user-account/) that is a member of a project which [has access to the Puhti service](https://docs.csc.fi/accounts/how-to-add-service-access-for-project/).
 >
-> ☝🏻 You should also have already [logged in to Puhti with SSH](https://csc-training.github.io/csc-env-eff/hands-on/connecting/ssh-puhti.html) or via the Puhti web interface (and opened a login node shell).
+> ☝🏻 You should also have already [logged in to Puhti with SSH](https://csc-training.github.io/csc-env-eff-old/hands-on/connecting/ssh-puhti.html) or via the Puhti web interface (and opened a login node shell).
 
 ## Navigating folders
 
@@ -47,7 +47,7 @@ permalink: /hands-on/linux_prerequisites/basic-linux-commands.html
 1. Download a file into this new folder. Use the command `wget` for downloading from a URL:
 
    ```bash
-   wget https://raw.githubusercontent.com/csc-training/csc-env-eff/master/part-1/prerequisites/my-first-file.txt
+   wget https://raw.githubusercontent.com/csc-training/csc-env-eff-old/master/part-1/prerequisites/my-first-file.txt
    ```
 
 2. Check what kind of file you got and what size it is using the `ls` command with some extra options:
@@ -85,7 +85,7 @@ permalink: /hands-on/linux_prerequisites/basic-linux-commands.html
 
 ## More information
 
-- Learn [how to edit that file](https://csc-training.github.io/csc-env-eff/hands-on/linux_prerequisites/basic-file-editing.html) in the next tutorial!
+- Learn [how to edit that file](https://csc-training.github.io/csc-env-eff-old/hands-on/linux_prerequisites/basic-file-editing.html) in the next tutorial!
 
 💡 For more information of a given command line `command`: type `man command` or `command --help` where `command` is replaced with the one that you need help with.
 

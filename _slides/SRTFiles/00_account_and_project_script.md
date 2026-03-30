@@ -26,7 +26,7 @@ This lecture explains what CSC-accounts and -projects are and how to manage them
 
 - CSC Account identifies you as a CSC user
 - With the accout you can join projects and access resources
-- Check out the [tutorial](https://csc-training.github.io/csc-env-eff/hands-on/connecting/credentials.html) and the [documentation](https://docs.csc.fi/accounts/)
+- Check out the [tutorial](https://csc-training.github.io/csc-env-eff-old/hands-on/connecting/credentials.html) and the [documentation](https://docs.csc.fi/accounts/)
 - Remember to keep your account alive by setting the password once a year
 - Never share your account or send the password to anyone
 
