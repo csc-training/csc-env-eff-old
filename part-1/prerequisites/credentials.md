@@ -7,6 +7,9 @@ nav_order: 1
 permalink: /hands-on/connecting/credentials.html
 ---
 
+{: .warning }
+**This website contains archived materials related to the retiring Puhti and Mahti supercomputers. The materials are no longer maintained, and will become obsolete once the systems are decommissioned in August 2026. [See the up-to-date materials here](https://csc-training.github.io/csc-env-eff/).**
+
 # Get a CSC account and a project
 
 > This document includes the information required when starting to use CSC supercomputers and other services.

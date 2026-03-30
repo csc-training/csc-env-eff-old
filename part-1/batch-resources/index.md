@@ -7,6 +7,9 @@ has_children: true
 has_toc: false
 ---
 
+{: .warning }
+**This website contains archived materials related to the retiring Puhti and Mahti supercomputers. The materials are no longer maintained, and will become obsolete once the systems are decommissioned in August 2026. [See the up-to-date materials here](https://csc-training.github.io/csc-env-eff/).**
+
 # 6. Batch job resource usage
 
 ## [6.1 Slides](https://a3s.fi/CSC_training/06_understanding_usage.html)

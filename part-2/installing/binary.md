@@ -9,6 +9,9 @@ has_toc: false
 permalink: /hands-on/installing/installing_hands-on_binary.html
 ---
 
+{: .warning }
+**This website contains archived materials related to the retiring Puhti and Mahti supercomputers. The materials are no longer maintained, and will become obsolete once the systems are decommissioned in August 2026. [See the up-to-date materials here](https://csc-training.github.io/csc-env-eff/).**
+
 # Installing binary applications
 
 > This tutorial is done on **Puhti**, which requires that:

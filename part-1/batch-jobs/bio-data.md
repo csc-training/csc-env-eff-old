@@ -9,6 +9,9 @@ has_toc: false
 permalink: /hands-on/batch_jobs/exercise_retrieving-bio-data.html
 ---
 
+{: .warning }
+**This website contains archived materials related to the retiring Puhti and Mahti supercomputers. The materials are no longer maintained, and will become obsolete once the systems are decommissioned in August 2026. [See the up-to-date materials here](https://csc-training.github.io/csc-env-eff/).**
+
 # Exercise: Retrieving data from bio data repositories
 
 > This exercise covers retrieving data from various commonly used bio data repositories.

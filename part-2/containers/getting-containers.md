@@ -9,6 +9,9 @@ has_toc: false
 permalink: /hands-on/singularity/singularity-tutorial_how_to_get_containers.html
 ---
 
+{: .warning }
+**This website contains archived materials related to the retiring Puhti and Mahti supercomputers. The materials are no longer maintained, and will become obsolete once the systems are decommissioned in August 2026. [See the up-to-date materials here](https://csc-training.github.io/csc-env-eff/).**
+
 # How to get containers
 
 💬 Building containers from scratch requires root privileges, so it can not be

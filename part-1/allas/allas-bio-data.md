@@ -9,6 +9,9 @@ has_toc: false
 permalink: /hands-on/allas/allas-tutorial.html
 ---
 
+{: .warning }
+**This website contains archived materials related to the retiring Puhti and Mahti supercomputers. The materials are no longer maintained, and will become obsolete once the systems are decommissioned in August 2026. [See the up-to-date materials here](https://csc-training.github.io/csc-env-eff/).**
+
 # Using Allas in CSC's HPC environment
 
 Before the actual exercise, open a view to the Allas service in your browser using the Puhti web interface.

@@ -7,6 +7,9 @@ nav_order: 2
 permalink: /hands-on/modules/module-exercise-with-aligners.html
 ---
 
+{: .warning }
+**This website contains archived materials related to the retiring Puhti and Mahti supercomputers. The materials are no longer maintained, and will become obsolete once the systems are decommissioned in August 2026. [See the up-to-date materials here](https://csc-training.github.io/csc-env-eff/).**
+
 # Biosoftware in Puhti
 
 > In this tutorial you will learn:

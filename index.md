@@ -4,6 +4,9 @@ layout: home
 nav_order: 1
 ---
 
+{: .warning }
+**This website contains archived materials related to the retiring Puhti and Mahti supercomputers. The materials are no longer maintained, and will become obsolete once the systems are decommissioned in August 2026. [See the up-to-date materials here](https://csc-training.github.io/csc-env-eff/).**
+
 # CSC Computing Environment
 {: .fs-9 }
 
